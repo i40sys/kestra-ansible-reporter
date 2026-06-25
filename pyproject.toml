@@ -1,6 +1,6 @@
 [project]
 name = "kestra-ansible-reporter"
-version = "0.0.0"
+version = "0.1.0"
 description = "A tool to generate HTML reports from Kestra Ansible execution logs."
 requires-python = ">=3.10"
 dependencies = [
