@@ -1,0 +1,20 @@
+[project]
+name = "kestra-ansible-reporter"
+version = "0.0.0"
+description = "A tool to generate HTML reports from Kestra Ansible execution logs."
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+    "ansi2html",
+    "python-dotenv"
+]
+
+[project.scripts]
+create-report = "reporter.main:main"
+
+[tool.commitizen]
+name = "cz_conventional_commits"
+version_provider = "pep621"
+tag_format = "v$version"
+major_version_zero = true
+update_changelog_on_bump = true
